@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e1319">
+<title>Sky Livraison — Connexion</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth">
+  <section class="brand">
+    <img class="logo" alt="SkyTech Prestation Informatique">
+    <h1>Vos livraisons à domicile, <em>simples et suivies</em></h1>
+    <p>Commandez, suivez et recevez vos colis où que vous soyez, avec un prix clair dès la commande.</p>
+    <ul class="feat">
+      <li><i>📦</i><span><b>Suivi en direct</b>En attente, en route, livré : vous savez où en est votre colis.</span></li>
+      <li><i>💰</i><span><b>Prix transparent</b>Le tarif est calculé selon la distance, le poids et l’urgence.</span></li>
+      <li><i>💬</i><span><b>Prévenu sur WhatsApp</b>Votre livreur vous avertit quand il part et quand il a livré.</span></li>
+    </ul>
+  </section>
+  <section class="panel">
+    <div class="box">
+      <h2 id="ttl">Bon retour</h2>
+      <p class="mu" id="sub">Connectez-vous pour accéder à votre espace.</p>
+      <div class="seg" style="margin-top:16px">
+        <button type="button" id="tin" class="on">Connexion</button>
+        <button type="button" id="tup">Créer un compte</button>
+      </div>
+      <div id="msg" style="margin-top:14px"></div>
+
+      <form id="fin">
+        <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label>Mot de passe<input name="pw" type="password" autocomplete="current-password" required></label>
+        <button class="btn" type="submit">Se connecter</button>
+      </form>
+
+      <form id="fup" hidden>
+        <label>Nom complet<input name="nom" autocomplete="name" required></label>
+        <label>Téléphone<input name="tel" inputmode="tel" autocomplete="tel" required></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label>Mot de passe (6 caractères minimum)<input name="pw" type="password" minlength="6" autocomplete="new-password" required></label>
+        <button class="btn" type="submit">Créer mon compte</button>
+      </form>
+
+      <p class="mu foot">SkyTech Prestation Informatique</p>
+    </div>
+  </section>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="login.js"></script>
+</body>
+</html>
